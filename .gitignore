@@ -1,0 +1,25 @@
+# Virtual environment
+myvenv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large data files - download separately from Kaggle
+data/*.csv
+!data/.gitkeep
