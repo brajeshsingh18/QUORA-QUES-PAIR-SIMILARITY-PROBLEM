@@ -27,4 +27,6 @@ data/processed/
 *.pkl
 *.joblib
 *.csv
+*.npz
+*.npy
 
