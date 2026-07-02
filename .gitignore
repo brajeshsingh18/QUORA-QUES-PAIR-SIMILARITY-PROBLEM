@@ -23,3 +23,8 @@ Thumbs.db
 # Large data files - download separately from Kaggle
 data/*.csv
 !data/.gitkeep
+data/processed/
+*.pkl
+*.joblib
+*.csv
+
