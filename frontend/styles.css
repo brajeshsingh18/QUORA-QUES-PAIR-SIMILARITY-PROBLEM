@@ -1,0 +1,310 @@
+/* ==========================================================
+   GLOBAL
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+html,
+body,
+[class*="css"]{
+    font-family: 'Poppins', sans-serif;
+}
+
+.stApp{
+    background: linear-gradient(135deg,#0b1120,#111827,#0f172a);
+    color:white;
+}
+
+/* Hide Streamlit default items */
+
+#MainMenu{
+    visibility:hidden;
+}
+
+footer{
+    visibility:hidden;
+}
+
+header{
+    visibility:hidden;
+}
+
+/* ==========================================================
+   HERO SECTION
+========================================================== */
+
+.hero-card{
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0px 15px 40px rgba(0,0,0,.35);
+    margin-bottom:30px;
+}
+
+.hero-title{
+    font-size:42px;
+    font-weight:800;
+    color:white;
+    margin-bottom:10px;
+}
+
+.hero-subtitle{
+
+    font-size:18px;
+    color:#e5e7eb;
+}
+
+/* ==========================================================
+   GLASS CARD
+========================================================== */
+
+.glass{
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    padding:25px;
+
+    box-shadow:0px 12px 30px rgba(0,0,0,.25);
+
+    margin-bottom:20px;
+
+}
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+.stButton>button{
+
+    width:100%;
+
+    background:linear-gradient(90deg,#2563eb,#4f46e5);
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    padding:15px;
+
+    transition:.3s;
+
+}
+
+.stButton>button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0px 12px 25px rgba(37,99,235,.4);
+
+}
+
+/* ==========================================================
+   TEXT AREA
+========================================================== */
+
+textarea{
+
+    background:#111827 !important;
+
+    color:white !important;
+
+    border-radius:15px !important;
+
+    border:2px solid #374151 !important;
+
+    font-size:16px !important;
+
+}
+
+textarea:focus{
+
+    border:2px solid #3b82f6 !important;
+
+}
+
+/* ==========================================================
+   RESULT CARD
+========================================================== */
+
+.success-card{
+
+    background:linear-gradient(135deg,#059669,#10b981);
+
+    padding:25px;
+
+    border-radius:20px;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.error-card{
+
+    background:linear-gradient(135deg,#dc2626,#ef4444);
+
+    padding:25px;
+
+    border-radius:20px;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.result-title{
+
+    font-size:30px;
+
+    font-weight:800;
+
+}
+
+.result-text{
+
+    font-size:18px;
+
+    margin-top:10px;
+
+}
+
+/* ==========================================================
+   METRIC CARDS
+========================================================== */
+
+.metric{
+
+    background:#1e293b;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    text-align:center;
+
+    border:1px solid #334155;
+
+}
+
+.metric-title{
+
+    color:#94a3b8;
+
+    font-size:15px;
+
+}
+
+.metric-value{
+
+    color:white;
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+/* ==========================================================
+   SIDEBAR
+========================================================== */
+
+section[data-testid="stSidebar"]{
+
+    background:#0f172a;
+
+    border-right:1px solid #334155;
+
+}
+
+/* ==========================================================
+   PROGRESS BAR
+========================================================== */
+
+.stProgress>div>div>div{
+
+    background:linear-gradient(90deg,#2563eb,#8b5cf6);
+
+}
+
+/* ==========================================================
+   INFO BOX
+========================================================== */
+
+.info-box{
+
+    background:#1e293b;
+
+    border-left:5px solid #3b82f6;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    margin-top:20px;
+
+}
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.footer{
+
+    text-align:center;
+
+    color:#94a3b8;
+
+    margin-top:40px;
+
+    font-size:14px;
+
+}
+
+/* ==========================================================
+   ANIMATION
+========================================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+.hero-card,
+.glass,
+.metric,
+.success-card,
+.error-card{
+
+    animation:fadeUp .6s ease;
+
+}
